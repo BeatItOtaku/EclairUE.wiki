@@ -1,1 +1,1 @@
-Welcome to the EclairTest wiki!
+エクレアのWikiです。
