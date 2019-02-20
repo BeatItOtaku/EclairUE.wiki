@@ -41,9 +41,9 @@ Visual Studio Installer(既にインストールされてる)を立ち上げる
 「変更」->「個別のコンポーネント」を開く  
 以下にチェックを入れる
 
-[x] Windows 8.1 SDK
-[x] Windows ユニバーサル CRT
-[x] Windows Universal CRT SDK
+* [x] Windows 8.1 SDK
+* [x] Windows ユニバーサル CRT
+* [x] Windows Universal CRT SDK
 
 「変更」を押す
 
