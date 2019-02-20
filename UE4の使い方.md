@@ -30,7 +30,7 @@ LatestではなくAllを選択、2018.1.4.6807を選択
 
 ## GitHub Desktopを使ってEclair3リポジトリをクローン
 
-# Eclair could not be compiledって言われて開けなくないときは
+# Eclair could not be compiledって言われて開けないときは
 1. Gitで変更中のファイルを事前にすべてコミットor破棄
 2. Wwise LauncherのUNREAL ENGINEタブを開く
 2. Modify Wwise... を押す[画像1] 必要な場合は"Use Wwise install"を使ってSDK filesを正しいディレクトリに直す[画像2]
