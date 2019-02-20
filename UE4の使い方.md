@@ -58,6 +58,14 @@ Visual Studio Installer(既にインストールされてる)を立ち上げる
 ![画像1](images/fail-to-compile1.jpg)
 ![画像2](images/fail-to-compile2.jpg)
 
+# それでもダメなときは
+
+ないとは思うけど…上記を全部やっても開けないときの対処法
+
+1. Eclair.uprojectを右クリックして、"Generate Visual Studio Project"
+2. Eclair.slnというファイルが出来るので、ダブルクリック
+3. 再生ボタンを押すと、ビルドが失敗し何らかのエラーメッセージが出るので中身をわらびに教える
+
 # Tips
 
 ### コンソールコマンドを実行する
