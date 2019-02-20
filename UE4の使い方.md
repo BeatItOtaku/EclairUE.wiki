@@ -33,7 +33,8 @@ LatestではなくAllを選択、2018.1.4.6807を選択
 # Eclair could not be compiledって言われて開けないときは
 1. Gitで変更中のファイルを事前にすべてコミットor破棄
 2. Wwise LauncherのUNREAL ENGINEタブを開く
-2. Modify Wwise... を押す[画像1] 必要な場合は"Use Wwise install"を使ってSDK filesを正しいディレクトリに直す[画像2]
+2. Eclairの下にあるModify Wwise... を押す[画像1]  
+必要な場合は"Use Wwise install"を使ってSDK filesを正しいディレクトリに直す[画像2]
 3. Modifyを押してしばらく待つ
 4. UE4を起動したら今度は成功するのでGitで変更ファイルをすべて破棄
 
