@@ -9,11 +9,13 @@
 5. UE4から開く
 
 ## Unreal Engine 4.19.2をインストール
-[UE4のページ](https://www.unrealengine.com/ja/what-is-unreal-engine-4)にアクセスし右上のダウンロードをクリック、アカウントを作りEpic Games Launcherをダウンロード、そして起動  
+[UE4のページ](https://www.unrealengine.com/ja/what-is-unreal-engine-4)にアクセスし右上のダウンロードをクリック、  
+アカウントを作りEpic Games Launcherをダウンロード、そして起動  
 Unreal Engine → ライブラリから4.19.2を選択してインストールを押す(4GBくらい食うのでPCの容量は確保しよう！)
 
 ## Wwise 2018.1.4.6807をインストール
 これは何かというと、サウンド周りを強くするソフトです。エクレアのプロジェクトを開くためには必須です　ごめんね  
+
 [ここ](https://www.audiokinetic.com/download/)からWwise Launcherをダウンロードしてインストール  
 Wwise Launcherを起動するとログイン画面が出てくるのでログイン（IDとパスワードはLINEのノートに書いてあります）  
 WWISEタブのINSTALL NEW VERSIONへ移動  
@@ -29,6 +31,8 @@ LatestではなくAllを選択、2018.1.4.6807を選択
 [ここ](https://desktop.github.com/)からダウンロード、インストールしてください　あんまり迷わないはず
 
 ## GitHub Desktopを使ってEclair3リポジトリをクローン
+クローンとは、ざっくり言うとダウンロードのことです
+GitHub Desktopで自分のGitHubアカウントでログインしたら`BeatItOtaku/Eclair3`が出てくると思うのでそれクリックして画面の指示に従って下さい
 
 # Eclair could not be compiledって言われて開けないときは
 1. Gitで変更中のファイルを事前にすべてコミットor破棄
