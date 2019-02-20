@@ -6,7 +6,8 @@
 2. Wwise 2018.1.4.6807をインストール
 3. GitHub Desktopをインストール
 4. Eclair3リポジトリをクローン
-5. UE4から開く
+5. Windows 8.1 SDKをインストール
+6. UE4から開く
 
 ## Unreal Engine 4.19.2をインストール
 [UE4のページ](https://www.unrealengine.com/ja/what-is-unreal-engine-4)にアクセスし右上のダウンロードをクリック、  
@@ -33,6 +34,18 @@ LatestではなくAllを選択、2018.1.4.6807を選択
 ## GitHub Desktopを使ってEclair3リポジトリをクローン
 クローンとは、ざっくり言うとダウンロードのことです
 GitHub Desktopで自分のGitHubアカウントでログインしたら`BeatItOtaku/Eclair3`が出てくると思うのでそれクリックして画面の指示に従って下さい
+
+## Windows 8.1 SDKをインストール
+
+Visual Studio Installer(既にインストールされてる)を立ち上げる  
+「変更」->「個別のコンポーネント」を開く  
+以下にチェックを入れる
+
+[x] Windows 8.1 SDK
+[x] Windows ユニバーサル CRT
+[x] Windows Universal CRT SDK
+
+「変更」を押す
 
 # Eclair could not be compiledって言われて開けないときは
 1. Gitで変更中のファイルを事前にすべてコミットor破棄
