@@ -37,8 +37,8 @@ LatestではなくAllを選択、2018.1.4.6807を選択
 3. Modifyを押してしばらく待つ
 4. UE4を起動したら今度は成功するのでGitで変更ファイルをすべて破棄
 
-![画像1](images/failed-to-compile1.jpg)
-![画像2](images/failed-to-compile2.jpg)
+![画像1](images/fail-to-compile1.jpg)
+![画像2](images/fail-to-compile2.jpg)
 
 # Tips
 
