@@ -10,7 +10,7 @@
 
 初回起動時には設定画面が現れます
 
-![]()
+![初期設定](images/conversation-preference.png)
 
 Eclairプロジェクト内の `ConversationProject` ディレクトリへのパスを入力します  
 **パスの最後はWindows: `\` Mac: '/' で終わるようにしてください**
@@ -41,6 +41,8 @@ Macの場合 `/Users/hoge/GithubDesktop/Eclair3/ConversationProject/`
 2. UE4も開きます
 3. `.eclairconversation` ファイルをUE4のフォルダビューにD&Dします
 4. インポートされます
+
+![D&D](images/conversation-import.png)
 
 インポートする先は、ステージに依存した会話の場合は `Level` フォルダ内の該当するフォルダに入れます
 アーカイブは `Contents/Base/EclairConversation/Archive/` に入れてください
