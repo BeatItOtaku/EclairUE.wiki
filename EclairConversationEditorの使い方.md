@@ -13,7 +13,7 @@
 ![初期設定](images/conversation-preference.png)
 
 Eclairプロジェクト内の `ConversationProject` ディレクトリへのパスを入力します  
-**パスの最後はWindows: `\` Mac: '/' で終わるようにしてください**
+**パスの最後はWindows: `\` Mac: `/` で終わるようにしてください**
 
 記入例
 
