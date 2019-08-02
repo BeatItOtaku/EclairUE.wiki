@@ -22,7 +22,7 @@
     * [切り替えスイッチ](切り替えスイッチ)
   * [UE4の使い方](UE4の使い方)
   * [githubの使い方](githubの使い方)
-  * [ConversationEditor使い方](ConversationEditorの使い方)
+  * [会話Editorの使い方](EclairConversationEditorの使い方)
   * [2週間ゲーム製作](2週間ゲーム製作)
     * [夢の国からの刺客](夢の国からの刺客)
     * [業火の脱走炉〜レイジングインフェルノ〜](業火の脱走炉〜レイジングインフェルノ〜)
