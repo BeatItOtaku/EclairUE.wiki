@@ -17,7 +17,7 @@ Eclairプロジェクト内の `ConversationProject` ディレクトリへのパ
 
 記入例
 
-Windowsの場合 `C:\Users\hoge\Documents\GithubDesktop\Eclair3\ConversationProject\`
+Windowsの場合 `C:\Users\hoge\Documents\GithubDesktop\Eclair3\ConversationProject\`  
 Macの場合 `/Users/hoge/GithubDesktop/Eclair3/ConversationProject/`
 
 左ペインにファイル一覧が現れたら成功です
@@ -42,7 +42,7 @@ Macの場合 `/Users/hoge/GithubDesktop/Eclair3/ConversationProject/`
 3. `.eclairconversation` ファイルをUE4のフォルダビューにD&Dします
 4. インポートされます
 
-![D&D](images/conversation-import.png)
+![D&D](images/conversation-import.gif)
 
 インポートする先は、ステージに依存した会話の場合は `Level` フォルダ内の該当するフォルダに入れます
 アーカイブは `Contents/Base/EclairConversation/Archive/` に入れてください
