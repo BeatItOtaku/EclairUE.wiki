@@ -59,3 +59,16 @@ UE4のフォルダビューから該当する会話を選んで「再インポ�
 ### ArchiveActorを使う方法
 ステージ上に配置された `ArchiveActor` をConversationと紐づけることができます  
 なんか適当にやっちゃってください
+
+### シーケンスのイベントで制御する方法
+ConversationのTypeを `Driven by Events`にすることで、シーケンスのイベントを使って会話を進めることができます
+
+1. レベルシーケンスを作り `ConversationPlayer`アクターを配置します
+2. シーケンスエディターにて、追加したConversationPlayerをトラックに追加します
+3. イベントトラックも追加します(「会話」などと分かりやすいトラック名をつけておくとよいでしょう)
+4. 追加したイベントトラックを右クリックしプロパティ>Event ReceiversにConversationPlayerを追加します
+5. `Next` という名前のイベントを適宜配置していきます
+
+ConversationPlayerのAuto Playをオフにした場合は、 `Play` イベントを先頭に配置する必要があります。
+
+分からなかったらValley_Sequenceを見るとよろし
